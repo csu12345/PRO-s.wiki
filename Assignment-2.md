@@ -1,4 +1,4 @@
-here is the URL for the assignment 2 and the attachments can be downloaded in it.
+Here is the URL for the assignment 2 and the attachments can be downloaded in it.
 
 PREVIEW:
 
